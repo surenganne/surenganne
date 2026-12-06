@@ -1,6 +1,8 @@
 # 💫 About Me:
 I am currently working on Agentic AI and Multi Agents. I love to explore the open source projects.
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=surenganne&theme=0)](https://git-wrapped.com/profiles/surenganne)
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/surenganne/) 
